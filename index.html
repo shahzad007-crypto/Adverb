@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GE 3: GLO6 - Adverbs Worksheet</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            background-color: #f3f4f6;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            overflow-x: hidden;
+        }
+        .score-circle {
+            width: 220px;
+            height: 220px;
+            border: 8px solid #dc2626;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 20px auto;
+            color: #dc2626;
+            font-weight: bold;
+            font-size: 40px;
+            text-align: center;
+            line-height: 1.2;
+        }
+        .input-underline {
+            border-bottom: 2px solid #94a3b8;
+            outline: none;
+            padding: 0 5px;
+            transition: border-color 0.3s;
+            background: transparent;
+        }
+        .input-underline:focus {
+            border-color: #2563eb;
+        }
+        @media print {
+            .no-print { display: none; }
+        }
+    </style>
+</head>
+<body class="p-4 md:p-8">
+
+    <div class="max-w-4xl mx-auto bg-white p-8 rounded-xl shadow-lg border border-gray-200">
+        <!-- Official Header -->
+        <div class="text-center border-b-2 border-gray-800 pb-4 mb-6">
+            <h1 class="text-xl font-bold uppercase">Preparatory Studies Center</h1>
+            <h2 class="text-lg font-semibold">General Foundation Program – GE 3</h2>
+            <p class="text-blue-600 font-bold mt-2">Learning Outcome(s): 6 (Adverbs)</p>
+        </div>
+
+        <!-- Student Info -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-8 no-print">
+            <div class="flex flex-col">
+                <label class="text-sm font-bold text-gray-700">Name:</label>
+                <input type="text" class="border-b border-gray-400 focus:border-blue-500 outline-none">
+            </div>
+            <div class="flex flex-col">
+                <label class="text-sm font-bold text-gray-700">Group:</label>
+                <input type="text" class="border-b border-gray-400 focus:border-blue-500 outline-none">
+            </div>
+            <div class="flex flex-col">
+                <label class="text-sm font-bold text-gray-700">Date:</label>
+                <input type="text" class="border-b border-gray-400 focus:border-blue-500 outline-none">
+            </div>
+        </div>
+
+        <!-- Practice Section -->
+        <div class="mb-10">
+            <h3 class="bg-gray-800 text-white px-4 py-2 font-bold rounded mb-4">Practice</h3>
+            <p class="italic text-gray-600 mb-6 font-medium">Choose the most suitable adverb from the options provided to complete each sentence.</p>
+            
+            <ol class="space-y-8 list-decimal list-inside text-lg">
+                <!-- Question 1 -->
+                <li class="border-b pb-4">
+                    She has 
+                    <select data-ans="already" class="input-underline mx-2 bg-gray-50 border border-gray-300 rounded p-1">
+                        <option value="">Select...</option>
+                        <option value="already">already</option>
+                        <option value="next">next</option>
+                        <option value="however">however</option>
+                    </select>
+                    finished her project.
+                </li>
+
+                <!-- Question 2 -->
+                <li class="border-b pb-4">
+                    <select data-ans="Finally" class="input-underline mx-2 bg-gray-50 border border-gray-300 rounded p-1">
+                        <option value="">Select...</option>
+                        <option value="Finally">Finally,</option>
+                        <option value="Probably">Probably</option>
+                        <option value="Recently">Recently</option>
+                    </select>
+                    I would like to thank everyone for coming.
+                </li>
+
+                <!-- Question 3 -->
+                <li class="border-b pb-4">
+                    I haven’t seen him 
+                    <select data-ans="since" class="input-underline mx-2 bg-gray-50 border border-gray-300 rounded p-1">
+                        <option value="">Select...</option>
+                        <option value="since">since</option>
+                        <option value="first">first</option>
+                        <option value="probably">probably</option>
+                    </select>
+                    last summer.
+                </li>
+
+                <!-- Question 4 -->
+                <li class="border-b pb-4">
+                    It was raining. 
+                    <select data-ans="Therefore" class="input-underline mx-2 bg-gray-50 border border-gray-300 rounded p-1">
+                        <option value="">Select...</option>
+                        <option value="Moreover">Moreover</option>
+                        <option value="Therefore">Therefore</option>
+                        <option value="Quite">Quite</option>
+                    </select>
+                    we decided to cancel the picnic.
+                </li>
+
+                <!-- Question 5 -->
+                <li class="border-b pb-4">
+                    He will 
+                    <select data-ans="probably" class="input-underline mx-2 bg-gray-50 border border-gray-300 rounded p-1">
+                        <option value="">Select...</option>
+                        <option value="then">then</option>
+                        <option value="probably">probably</option>
+                        <option value="since">since</option>
+                    </select>
+                    pass the exam with some revision.
+                </li>
+
+                <!-- Question 6 -->
+                <li class="border-b pb-4">
+                    Car sales fell 
+                    <select data-ans="sharply" class="input-underline mx-2 bg-gray-50 border border-gray-300 rounded p-1">
+                        <option value="">Select...</option>
+                        <option value="however">however</option>
+                        <option value="sharply">sharply</option>
+                        <option value="in addition">in addition</option>
+                    </select>
+                    in the final quarter of the year.
+                </li>
+
+                <!-- Question 7 -->
+                <li class="border-b pb-4">
+                    After a period of stability, the figures 
+                    <select data-ans="slightly" class="input-underline mx-2 bg-gray-50 border border-gray-300 rounded p-1">
+                        <option value="">Select...</option>
+                        <option value="slightly">slightly</option>
+                        <option value="since">since</option>
+                        <option value="probably">probably</option>
+                    </select>
+                    declined.
+                </li>
+
+                <!-- Question 8 -->
+                <li class="border-b pb-4">
+                    Online shopping is fast and convenient. 
+                    <select data-ans="Nevertheless" class="input-underline mx-2 bg-gray-50 border border-gray-300 rounded p-1">
+                        <option value="">Select...</option>
+                        <option value="Furthermore">Furthermore</option>
+                        <option value="Similarly">Similarly</option>
+                        <option value="Nevertheless">Nevertheless</option>
+                    </select>
+                    some people prefer to see products in person.
+                </li>
+
+                <!-- Question 9 -->
+                <li class="border-b pb-4">
+                    Regular exercise helps maintain a healthy weight. 
+                    <select data-ans="Furthermore" class="input-underline mx-2 bg-gray-50 border border-gray-300 rounded p-1">
+                        <option value="">Select...</option>
+                        <option value="Furthermore">Furthermore</option>
+                        <option value="By contrast">By contrast</option>
+                        <option value="Firstly">Firstly</option>
+                    </select>
+                    it improves mental health.
+                </li>
+
+                <!-- Question 10 -->
+                <li class="border-b pb-4">
+                    The sales of electric cars rose sharply after 2015. 
+                    <select data-ans="Similarly" class="input-underline mx-2 bg-gray-50 border border-gray-300 rounded p-1">
+                        <option value="">Select...</option>
+                        <option value="Similarly">Similarly</option>
+                        <option value="However">However</option>
+                        <option value="In addition">In addition</option>
+                    </select>
+                    hybrid car sales also increased significantly.
+                </li>
+            </ol>
+        </div>
+
+        <!-- Submit Button -->
+        <div class="text-center mb-10 no-print">
+            <button onclick="calculateScore()" class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-4 px-10 rounded-full shadow-lg transition transform active:scale-95">
+                Submit Worksheet
+            </button>
+        </div>
+
+        <!-- Result Score Circle -->
+        <div id="score-container" class="hidden text-center pb-10">
+            <div class="score-circle" id="circle-display">
+                0 / 10
+            </div>
+            <p class="text-gray-500 italic mt-2">Worksheet Submitted Successfully</p>
+        </div>
+    </div>
+
+    <script>
+        function calculateScore() {
+            let score = 0;
+            const selects = document.querySelectorAll('select');
+            
+            selects.forEach(sel => {
+                const userVal = sel.value;
+                const correctVal = sel.getAttribute('data-ans');
+                
+                // Clear any previous color formatting
+                sel.classList.remove('bg-green-100', 'bg-red-100', 'border-green-500', 'border-red-500');
+
+                if (userVal === correctVal) {
+                    score++;
+                    sel.classList.add('bg-green-100', 'border-green-500');
+                } else {
+                    sel.classList.add('bg-red-100', 'border-red-500');
+                }
+            });
+
+            const finalTotal = selects.length;
+
+            // Display result
+            document.getElementById('score-container').classList.remove('hidden');
+            document.getElementById('circle-display').innerHTML = `Score<br>${score} / ${finalTotal}`;
+            
+            // Scroll to bottom
+            window.scrollTo({ top: document.body.scrollHeight, behavior: 'smooth' });
+            
+            // Disable inputs after submit
+            const allInputs = document.querySelectorAll('input, select, button');
+            allInputs.forEach(el => {
+                if(el.id !== 'circle-display') el.disabled = true;
+                if(el.tagName === 'BUTTON') el.classList.add('opacity-50', 'cursor-not-allowed');
+            });
+        }
+    </script>
+</body>
+</html>
